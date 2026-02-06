@@ -1,0 +1,30 @@
+{
+    "name": "ecw/dashboard",
+    "description": "Ein Laravel Plugin zur Verwaltung",
+    "version": "1.0.0",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Samuel Tharun",
+            "email": "Samuel.Tharun@web.de"
+        }
+    ],
+    "require": {
+        "php": "^8.0",
+        "illuminate/support": "^8.0|^9.0|^10.0|^11.0|^12.0",
+        "phpseclib/phpseclib": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "ecw\\dashboard\\": ""
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ecw\\dashboard\\Providers\\SshDashboardServiceProvider"
+            ]
+        }
+    }
+}
